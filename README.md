@@ -1,0 +1,1 @@
+Based off of Back-Projection Diffusion: Solving the Wideband Inverse Scattering Problem with Diffusion Models by Zhang et al. the code incorporates a Physics informed loss term to generate more accurate material reconstructions. 
